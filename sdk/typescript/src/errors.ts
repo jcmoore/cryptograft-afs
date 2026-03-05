@@ -22,6 +22,7 @@ export type FsSyscall =
   | 'rmdir'
   | 'rm'
   | 'unlink'
+  | 'link'
   | 'rename'
   | 'scandir'
   | 'copyfile'

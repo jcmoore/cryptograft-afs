@@ -18,3 +18,4 @@ export type {
 } from './interface.js';
 
 export { AgentFS } from './agentfs.js';
+export { CryptograftAFS } from './cryptograft-afs.js';
